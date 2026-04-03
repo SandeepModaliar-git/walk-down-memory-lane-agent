@@ -56,3 +56,202 @@
 2026-04-01 00:01:09,640 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
 2026-04-01 00:01:10,855 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
 2026-04-01 22:01:16,041 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:19:53,531 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:21:07,874 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:22:33,670 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:24:14,741 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:31:02,614 - INFO - Cart Agent in action ...
+2026-04-03 14:31:03,622 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:31:03,758 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 14:35:50,316 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:35:50,350 - INFO - Cart Agent in action ...
+2026-04-03 14:35:51,119 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:35:51,279 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 14:39:23,733 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:39:23,798 - INFO - Cart Agent in action ...
+2026-04-03 14:39:24,743 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:39:24,983 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 14:43:56,487 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:43:57,396 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:44:53,488 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:44:53,545 - INFO - Cart Agent in action ...
+2026-04-03 14:44:54,292 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:44:54,661 - INFO - Sure! Please provide the query from which you want to extract the mobile phone brands and accessories.
+2026-04-03 14:46:14,034 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:46:14,108 - INFO - Cart Agent in action ...
+2026-04-03 14:46:14,800 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:46:15,118 - INFO - Sure. Please provide the query you would like me to extract the mobile phone brands and accessories from.
+2026-04-03 14:47:21,461 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:47:21,545 - INFO - Cart Agent in action ...
+2026-04-03 14:47:22,058 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:47:22,117 - INFO - Answer: 
+2026-04-03 14:50:55,797 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:50:55,876 - INFO - Cart Agent in action ...
+2026-04-03 14:50:56,370 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:50:56,438 - INFO - Response: 
+2026-04-03 14:54:58,183 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:54:58,232 - INFO - Cart Agent in action ...
+2026-04-03 14:54:58,996 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:54:59,187 - INFO - iPhone 15 Pro, AirPods
+2026-04-03 14:59:35,185 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:59:35,342 - INFO - Cart Agent in action ...
+2026-04-03 14:59:35,813 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 14:59:36,167 - INFO - iPhone 15 Pro, AirPods
+2026-04-03 15:00:53,123 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:00:54,572 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:02:38,845 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:02:38,892 - INFO - Cart Agent in action ...
+2026-04-03 15:02:39,630 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:02:39,868 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 15:06:11,197 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:06:11,262 - INFO - Cart Agent in action ...
+2026-04-03 15:06:11,725 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:06:11,945 - INFO - iPhone 15 Pro, AirPods
+2026-04-03 15:14:28,642 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:14:29,483 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:15:46,034 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:15:46,131 - INFO - Cart Agent in action ...
+2026-04-03 15:15:46,793 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:15:47,049 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 15:16:14,362 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:16:14,459 - INFO - Cart Agent in action ...
+2026-04-03 15:16:52,058 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:16:52,570 - INFO - Cart Agent in action ...
+2026-04-03 15:39:06,051 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:39:06,097 - INFO - Cart Agent in action ...
+2026-04-03 15:39:06,874 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:39:07,103 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 15:43:32,076 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:43:32,159 - INFO - Cart Agent in action ...
+2026-04-03 15:46:55,547 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:46:55,571 - INFO - Cart Agent in action ...
+2026-04-03 15:48:16,852 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:48:16,995 - INFO - Cart Agent in action ...
+2026-04-03 15:48:39,787 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:48:39,812 - INFO - Cart Agent in action ...
+2026-04-03 15:48:39,812 - INFO - Retrieving Items from the Cart
+2026-04-03 15:51:22,697 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:51:22,773 - INFO - Cart Agent in action ...
+2026-04-03 15:51:22,773 - INFO - Retrieving Items from the Cart
+2026-04-03 15:51:47,991 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 15:51:48,027 - INFO - Cart Agent in action ...
+2026-04-03 15:51:48,027 - INFO - Retrieving Items from the Cart
+2026-04-03 16:04:06,914 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:04:06,976 - INFO - Cart Agent in action ...
+2026-04-03 16:04:06,976 - INFO - Retrieving Items from the Cart
+2026-04-03 16:06:16,039 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:06:16,754 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:08:28,232 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:08:28,922 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:09:02,338 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:09:02,432 - INFO - 
+        Episode 1:
+        - User Query: Suggest me some accessories for the items that I purchased earlier?
+        - Assistant Response: It looks like I don’t have any specific details about items you've purchased or your preferences from past interactions. However, I can suggest some universal accessories for various categories. Here are some general ideas to consider based on common items:
+
+1. **Electronics (Smartphone, Tablet, Laptop):**
+   - **Cases:** Protective cases or sleeves.
+   - **Screen Protectors:** To keep your screens scratch-free.
+   - **Chargers:** Extra chargers or power banks for on-the-go charging.
+   - **Headphones/Earbuds:** Quality audio accessories for better sound.
+
+2. **Fashion (Clothing, Shoes):**
+   - **Jewelry:** Necklaces, bracelets, or earrings to complement outfits.
+   - **Bags:** Stylish handbags or backpacks that match your clothing style.
+   - **Hats:** Caps or beanies for a fashion statement.
+   - **Scarves or Belts:** Accessories to enhance your wardrobe.
+
+3. **Home (Furniture, Decor):**
+   - **Throw Pillows or Blankets:** For an aesthetic touch to your living space.
+   - **Artwork or Prints:** Wall art to personalize your environment.
+   - **Smart Home Devices:** Things like smart speakers or lighting.
+   - **Coasters or Decorative Trays:** To add flair and functionality.
+
+4. **Fitness Gear:**
+   - **Water Bottles:** Insulated or stylish bottles for workouts.
+   - **Gym Bags:** A durable bag to carry workout essentials.
+   - **Fitness Trackers:** To monitor your workouts and health.
+   - **Yoga Mats or Gloves:** For comfort during workouts.
+
+If you can share what specific items you recently purchased, I can offer more tailored suggestions!
+        - Cart Snapshot: ['Samsung Galaxy A32', 'Samsung Galaxy Buds Live']
+        
+
+        Episode 2:
+        - User Query: Suggest me some accessories for the items in the cart?
+        - Assistant Response: It looks like you don't have any items in your cart yet or previous interactions to inform your preferences. However, I can suggest some general accessories that are often popular. Here are some ideas:
+
+1. **For Electronics**:
+   - **Headphones or Earbuds**: Great for enjoying music or podcasts on the go.
+   - **Portable Charger**: Essential for keeping your devices powered throughout the day.
+   - **Car Phone Mount**: Perfect for hands-free navigation in your vehicle.
+
+2. **For Fashion Items**:
+   - **Jewelry**: A nice pair of earrings or a statement necklace can elevate any outfit.
+   - **Bags or Backpacks**: A stylish or functional bag can complement your look or help carry essentials.
+   - **Sunglasses**: A fashionable pair of sunglasses can complete your outfit while protecting your eyes.
+
+3. **For Home Decor**:
+   - **Throw Pillows**: Add comfort and style to your living space.
+   - **Wall Art**: Personalize your home with prints or canvas art that reflects your style.
+   - **Candles or Diffusers**: Create a cozy atmosphere with scented options.
+
+4. **For Fitness Gear**:
+   - **Water Bottle**: Stay hydrated during workouts with an insulated bottle.
+   - **Yoga Mat**: If you’re into yoga or exercise at home, this can be a great addition.
+   - **Fitness Tracker**: Keep track of your activity and health metrics.
+
+If you can provide specific items you’re interested in or categories, I can tailor my suggestions even more closely!
+        - Cart Snapshot: ['Samsung Galaxy A32', 'Samsung Galaxy Buds Live']
+        
+
+        Episode 3:
+        - User Query: Do I have anything in my cart?
+        - Assistant Response: Product(s) in the cart Samsung Galaxy A32, Samsung Galaxy Buds Live
+        - Cart Snapshot: ['Samsung Galaxy A32', 'Samsung Galaxy Buds Live']
+        
+2026-04-03 16:09:03,460 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:13:01,332 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:13:01,339 - INFO - Cart Agent in action ...
+2026-04-03 16:13:01,340 - INFO - Adding Items to the Cart ..
+2026-04-03 16:13:02,048 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:13:02,994 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live, Phone Case, Screen Protector, Portable Charger, Car Mount, Charging Case Cover, Ear Tips, Neck Strap or Holder, Wireless Charger
+2026-04-03 16:14:40,647 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:14:40,668 - INFO - Cart Agent in action ...
+2026-04-03 16:14:40,668 - INFO - Adding Items to the Cart ..
+2026-04-03 16:14:41,365 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:14:41,476 - INFO - Screen Protector, Portable Charger
+2026-04-03 16:15:01,234 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:15:01,327 - INFO - Cart Agent in action ...
+2026-04-03 16:15:01,327 - INFO - Adding Items to the Cart ..
+2026-04-03 16:15:02,060 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:15:02,099 - INFO - Screen Protector, Portable Charger
+2026-04-03 16:17:34,115 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:17:34,161 - INFO - Cart Agent in action ...
+2026-04-03 16:17:34,161 - INFO - Adding Items to the Cart ..
+2026-04-03 16:17:34,734 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:17:35,046 - INFO - Samsung Galaxy A32, Samsung Galaxy Buds Live
+2026-04-03 16:18:09,143 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:18:09,172 - INFO - Cart Agent in action ...
+2026-04-03 16:18:09,172 - INFO - Retrieving Items from the Cart
+2026-04-03 16:18:40,787 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:18:40,817 - INFO - 
+        Episode 1:
+        - User Query: What is there in my cart currently?
+        - Assistant Response: Product(s) in the cart Samsung Galaxy Buds Live, Samsung Galaxy A32
+        - Cart Snapshot: ['Samsung Galaxy Buds Live', 'Samsung Galaxy A32']
+        
+
+        Episode 2:
+        - User Query: Please add Samsung Galaxy A32 and Samsung Galaxy Buds Live to the cart
+        - Assistant Response: Added product(s) Samsung Galaxy A32, Samsung Galaxy Buds Live to the cart
+        - Cart Snapshot: ['Samsung Galaxy Buds Live', 'Samsung Galaxy A32']
+        
+2026-04-03 16:18:41,395 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:19:12,727 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:19:12,767 - INFO - Cart Agent in action ...
+2026-04-03 16:19:12,767 - INFO - Adding Items to the Cart ..
+2026-04-03 16:19:13,446 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:19:13,542 - INFO - Screen Protector
+2026-04-03 16:20:37,095 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 16:22:25,755 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
